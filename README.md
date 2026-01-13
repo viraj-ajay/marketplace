@@ -2,7 +2,7 @@
 
 Nexus Marketplace is a high-performance, enterprise-grade e-commerce platform built to demonstrate a modern software development lifecycle (SDLC). It features a decoupled architecture with a **FastAPI** backend, a **React** frontend, and a **PostgreSQL** data layer, fully containerized with **Docker**.
 
-**[Live Demo Link]** | **[Backend API Docs]**
+**[[Live Demo Link](https://marketplace-gmjkxv0j9-viraj-ajays-projects.vercel.app/)]**
 
 ---
 
